@@ -39,7 +39,7 @@ PHONE_COUNTS = {
     "blog/siding-replacement-everett-wa.html": (4, 6),
     "blog/whole-home-renovation-cost-everett.html": (5, 7),
     "contact.html": (6, 6), "contractor-disclosure.html": (5, 7),
-    "index.html": (7, 8), "portfolio.html": (4, 6), "privacy.html": (5, 6),
+    "index.html": (6, 8), "portfolio.html": (4, 6), "privacy.html": (5, 6),
     "services/adu-construction.html": (4, 7),
     "services/bathroom-remodeling.html": (5, 7),
     "services/custom-carpentry.html": (5, 7),
